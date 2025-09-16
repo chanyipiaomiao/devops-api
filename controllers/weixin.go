@@ -23,5 +23,5 @@ func (w *WeixinController) SendMessage() {
 		return
 	}
 
-	w.JsonOK(weixinEntryType, StringMap{"result": "send ok"}, true)
+	w.JsonOK(weixinEntryType, StringMap{"result": "send ok test1111"}, true)
 }
